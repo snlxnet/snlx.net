@@ -46,6 +46,8 @@
     "dc.svg", "brushless.svg", "stepper.svg",
     "magnets.css",
     "magnets.js",
+    "audiowide.ttf",
+    "jetbrains mono.ttf",
   )
 
   document("404.html")[
