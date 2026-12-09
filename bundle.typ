@@ -1,4 +1,4 @@
-#let use(..args) = for name in args.pos() { asset(name, read(name)) }
+#let use(..args) = for name in args.pos() { asset(name, read(name, encoding: none)) }
 #let redir(from, to) = document(from + ".html")[
   #html.script("window.location = 'https://" + to + "'")
 ]
