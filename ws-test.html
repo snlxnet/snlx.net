@@ -10,7 +10,7 @@
 				<input type="submit" value="Send">
 			</form>
       <script>
-        const sock = new WebSocket("wss://tau-ceti.taile5154e.ts.net/demo");
+        const sock = new WebSocket("wss://tau-ceti.roadrunner-wyrm.ts.net/demo");
         sock.onmessage = (e) => {
 				console.log(e)
           state.textContent = e.data;
