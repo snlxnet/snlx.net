@@ -48,7 +48,7 @@
     "magnets.js",
     "audiowide.ttf",
     "jetbrains mono.ttf",
-    "ws-test.html"
+    "relay.js"
   )
 
   document("404.html")[
